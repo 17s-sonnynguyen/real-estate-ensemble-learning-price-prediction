@@ -1,0 +1,15 @@
+# Dataset
+*.csv
+*.xlsx
+*.xls
+*.parquet
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
